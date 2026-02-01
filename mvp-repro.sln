@@ -1,0 +1,36 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "repro", "repro", "{7D17A2C1-7FBF-C840-8B2B-257F95A309C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NewProgram", "repro\NewProgram\NewProgram.csproj", "{58E04A2B-AD5C-85F4-5635-9B92D0109929}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LegacyProgram", "repro\LegacyProgram\LegacyProgram.csproj", "{F92D63C9-DEBF-9029-7525-38C43A2D8EB1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{58E04A2B-AD5C-85F4-5635-9B92D0109929}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58E04A2B-AD5C-85F4-5635-9B92D0109929}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58E04A2B-AD5C-85F4-5635-9B92D0109929}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58E04A2B-AD5C-85F4-5635-9B92D0109929}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F92D63C9-DEBF-9029-7525-38C43A2D8EB1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F92D63C9-DEBF-9029-7525-38C43A2D8EB1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F92D63C9-DEBF-9029-7525-38C43A2D8EB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F92D63C9-DEBF-9029-7525-38C43A2D8EB1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{58E04A2B-AD5C-85F4-5635-9B92D0109929} = {7D17A2C1-7FBF-C840-8B2B-257F95A309C7}
+		{F92D63C9-DEBF-9029-7525-38C43A2D8EB1} = {7D17A2C1-7FBF-C840-8B2B-257F95A309C7}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {99168DBD-EB2D-4A5D-A564-FBAB8960AE55}
+	EndGlobalSection
+EndGlobal
